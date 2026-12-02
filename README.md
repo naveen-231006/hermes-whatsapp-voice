@@ -2,7 +2,7 @@
 
 A shared voice line for a small, trusted group. Call the bot from WhatsApp to talk with Hermes or have the assistant call back when something needs your attention.
 
-## How access works
+## Features
 
 - **Owners** can talk to Hermes and use the assistant tools available to them.
 - **Guests** can have a voice conversation in a separate session.
@@ -10,11 +10,11 @@ A shared voice line for a small, trusted group. Call the bot from WhatsApp to ta
 
 The bot answers approved callers and handles one call at a time.
 
-## Getting started
+## Quick start
 
-Use an existing Hermes installation, a separate WhatsApp account for the bot, and access to Gemini Live. For owner calls to use your project's tools, enable the Hermes API server. The custom voice component builds locally and requires Rust, CMake, and a C compiler.
+You’ll need an existing Hermes installation, a separate WhatsApp account for the bot, and Gemini Live access. Building the voice component requires Rust, CMake, and a C compiler. Enable the Hermes API server if you want owners to use Hermes tools during a call.
 
-1. Authenticate Git for this private repository, then install the plugin and build the voice component.
+1. Install the plugin and build the voice component.
 
    ```sh
    hermes plugins install https://github.com/naveen-231006/hermes-whatsapp-voice.git --enable
@@ -39,6 +39,6 @@ Use an existing Hermes installation, a separate WhatsApp account for the bot, an
 
 For configuration details and a full test checklist, see the [approved callers guide](docs/approved-callers.md).
 
-## Credit
+## License and credits
 
 Built on the open-source [Hermes WhatsApp Voice plugin](https://github.com/ashwanthbalakrishnan5/hermes-whatsapp-voice), with added support for multiple owners and voice-only guests. Distributed under the [MIT License](LICENSE).
